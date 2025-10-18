@@ -1,0 +1,51 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_gradient_103"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <TextView android:text="Đơn hàng (A)" android:textSize="20sp"
+            android:textStyle="bold" android:textColor="@android:color/white"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etName" android:hint="Tên hàng"
+            android:background="@android:color/white" android:padding="10dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"/>
+
+        <EditText android:id="@+id/etQty" android:hint="Số lượng" android:inputType="number"
+            android:background="@android:color/white" android:padding="10dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <EditText android:id="@+id/etPrice" android:hint="Đơn giá (VND)" android:inputType="numberDecimal"
+            android:background="@android:color/white" android:padding="10dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <EditText android:id="@+id/etVat" android:hint="VAT (%)" android:inputType="numberDecimal"
+            android:background="@android:color/white" android:padding="10dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <EditText android:id="@+id/etDiscount" android:hint="Giảm giá (%)" android:inputType="numberDecimal"
+            android:background="@android:color/white" android:padding="10dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <Button android:id="@+id/btnNext" android:text="Tiếp tục → Checkout"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginTop="16dp"/>
+
+        <TextView android:id="@+id/tvResult" android:textColor="@android:color/white"
+            android:text="Tổng sẽ hiện ở đây" android:layout_marginTop="12dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
